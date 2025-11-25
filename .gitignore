@@ -1,0 +1,15 @@
+# Python 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 环境变量文件
+.env

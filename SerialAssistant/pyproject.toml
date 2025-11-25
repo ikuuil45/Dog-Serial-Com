@@ -1,0 +1,25 @@
+[project]
+name = "dog-serial-com"
+version = "1.0.0"
+description = "Dog Serial Com · Windows 本地串口调试工具（Purefox 维护）。"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Purefox" }
+]
+dependencies = [
+  "PySide6>=6.8.1",
+  "pyserial>=3.5",
+  "charset-normalizer>=3.4"
+]
+
+[project.scripts]
+dog-serial-com = "serial_assistant.app:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
